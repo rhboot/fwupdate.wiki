@@ -20,7 +20,14 @@ Are you applying multiple capsules simultaneously?  This could mean doing a TPM 
 * This removes the payloads from EFI system partition, Boot entries and all NVRAM variables.
 2. Re-run just one update at a time.  If this fixes your problem, please report an issue with the relevant details.
 ## Only doing one update and it fails
-1. Enable the fwup.efi debugging facility.  To do this run this command as root:
+1. Enable the fwup.efi debugging facility.  
+### Running fwupdate >= 11 (or from git)
+Run this command as root:
+```
+fwupdate -d
+```
+### Running fwupdate <= 10
+Run this command as root:
 ```
 printf "\x07\x00\x00\x00\x01" > /sys/firmware/efi/efivars/FWUPDATE_VERBOSE-0abba7dc-e516-4167-bbf5-4d9d1c739416
 ```
