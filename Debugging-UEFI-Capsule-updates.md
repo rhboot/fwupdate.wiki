@@ -2,6 +2,9 @@
 If you're running into problems with fwupdate not doing UEFI capsule updates, please first try master in case it's already been fixed.
 * If you are running with secure boot enabled, please disable secure boot while trying master (you won't have signed binaries).
 
+# Not enabled in BIOS
+Check that capsule updates are enabled in the BIOS settings. On Dell systemts, they are called "UEFI capsule firmware updates" and on Lenovo "Windows UEFI firmware update". Other vendors might use different names.
+
 # Not booting into fwup.efi
 First check and make sure that the boot entry is getting created.  
 You can check this from `efibootmgr -v` output.
